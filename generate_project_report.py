@@ -403,7 +403,7 @@ REFERENCES = [
 
 def prelim(story):
     story.append(Spacer(1, 0.45 * inch))
-    story.append(p("Brainware University", "UniversityTitle"))
+    story.append(p("Swami Vivekananda University", "UniversityTitle"))
     story.append(p("Department of Computer Science", "BodyCenter"))
     story.append(Spacer(1, 0.45 * inch))
     story.append(p("Project Report", "ReportTitle"))
@@ -411,8 +411,8 @@ def prelim(story):
     story.append(p('"Real-Time Face and Hand Recognition System using Python"', "ReportTitle"))
     story.append(Spacer(1, 0.55 * inch))
     story.append(p("<b>Submitted by</b>", "BodyCenter"))
-    story.append(p("Tamanash Chakraborty", "BodyCenter"))
-    story.append(p("<b>Academic Session:</b> 2025-2026", "BodyCenter"))
+    story.append(p("Nilanjan Hatuya", "BodyCenter"))
+    story.append(p("<b>Academic Session:</b> 2026-2027", "BodyCenter"))
     story.append(Spacer(1, 0.55 * inch))
     story.append(p("A university-level project report submitted for academic project evaluation.", "BodyCenter"))
     story.append(p(f"Date of Generation: {date.today().strftime('%d %B %Y')}", "BodyCenter"))
@@ -420,30 +420,30 @@ def prelim(story):
 
     story.append(h("Certificate"))
     for text in [
-        "This is to certify that the project report entitled <b>Real-Time Face and Hand Recognition System using Python</b> has been prepared by <b>Tamanash Chakraborty</b>, Department of Computer Science, Brainware University, during the academic session 2025-2026.",
+        "This is to certify that the project report entitled <b>Real-Time Face and Hand Recognition System using Python</b> has been prepared by <b>Nilanjan Hatuya</b>, Department of Computer Science, Swami Vivekananda University, during the academic session 2026-2027.",
         "The report documents the design, methodology, implementation, and analysis of a real-time Python computer vision system integrating face recognition methodology with MediaPipe hand tracking.",
         "The work follows a structured academic format and includes literature review, system analysis, system design, methodology, implementation discussion, result interpretation, conclusion, future scope, references, and appendix material.",
     ]:
         story.append(p(text))
     story.append(Spacer(1, 0.55 * inch))
     story.append(p("<b>Department of Computer Science</b>", "BodyLeft"))
-    story.append(p("Brainware University", "BodyLeft"))
+    story.append(p("Swami Vivekananda University", "BodyLeft"))
     story.append(PageBreak())
 
     story.append(h("Declaration"))
     for text in [
-        "I, <b>Tamanash Chakraborty</b>, hereby declare that the project report entitled <b>Real-Time Face and Hand Recognition System using Python</b> has been prepared by me for academic submission in the Department of Computer Science, Brainware University.",
+        "I, <b>Nilanjan Hatuya</b>, hereby declare that the project report entitled <b>Real-Time Face and Hand Recognition System using Python</b> has been prepared by me for academic submission in the Department of Computer Science, Swami Vivekananda University.",
         "The ideas, references, and research works used in the literature review have been acknowledged in IEEE format. The implementation discussion is based on Python, OpenCV, MediaPipe, DeepFace concepts, and real-time software design.",
         "The project reflects my understanding of artificial intelligence vision systems, biometric recognition, hand tracking, and academic documentation.",
     ]:
         story.append(p(text))
     story.append(Spacer(1, 0.55 * inch))
-    story.append(p("Tamanash Chakraborty", "BodyLeft"))
+    story.append(p("Nilanjan Hatuya", "BodyLeft"))
     story.append(PageBreak())
 
     story.append(h("Acknowledgement"))
     for text in [
-        "I express sincere gratitude to Brainware University and the Department of Computer Science for providing the academic environment and project-oriented learning support required for this work.",
+        "I express sincere gratitude to Swami Vivekananda University and the Department of Computer Science for providing the academic environment and project-oriented learning support required for this work.",
         "I am thankful to the faculty members for introducing the foundations of programming, artificial intelligence, software engineering, and computer vision that helped shape this project.",
         "I acknowledge the open-source communities behind Python, OpenCV, MediaPipe, DeepFace, TensorFlow, and ReportLab. These tools make advanced vision systems accessible for student learning.",
         "I also thank my family, friends, and classmates for their encouragement throughout the academic session.",
