@@ -45,3 +45,9 @@ Real-Time_Face_and_Hand_Recognition_System_Report.pdf
 - `generate_project_report.py` - ReportLab PDF generator
 - `Real-Time_Face_and_Hand_Recognition_System_Report.pdf` - generated 60-page academic report
 - `requirements.txt` - Python dependencies
+
+## License
+
+This project is licensed under the MIT License. See `LICENSE` for details.
+
+Copyright (c) 2026 Tamanash Chakraborty.
